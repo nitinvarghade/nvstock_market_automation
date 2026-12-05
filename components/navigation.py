@@ -530,12 +530,31 @@ def show_selected_stock():
         f"📌 Selected Stock: **{stock.replace('.NS', '')}**"
     )
 
+# ============================================================
+# NVSTOCK ACCOUNT / LOGOUT
+# ============================================================
+
+def show_account_navigation():
+
+    st.sidebar.divider()
+
+    st.sidebar.markdown("### 🔐 NVStock Account")
+
+    st.sidebar.caption("Authenticated session")
+
+    st.sidebar.link_button(
+        "🚪 Logout",
+        "/logout",
+        width="stretch",
+    )
 
 # ============================================================
 # PAGE NAVIGATION
 # ============================================================
 
 def show_page_navigation():
+
+    show_account_navigation()
 
     pages = [
         (
